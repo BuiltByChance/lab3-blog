@@ -1,0 +1,14 @@
+# Local dependencies, generated output and private runtime data
+**/node_modules/
+**/.next/
+**/out/
+**/data/
+**/.env*
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite-*
+**/*.tsbuildinfo
+**/next-env.d.ts
+**/*.log
+.DS_Store

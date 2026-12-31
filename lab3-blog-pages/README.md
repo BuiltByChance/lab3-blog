@@ -14,3 +14,7 @@ pnpm build
 开发运行：`pnpm dev --hostname 127.0.0.1 --port 3002`，访问 `http://127.0.0.1:3002/lab3-blog/`。
 
 全栈源码位于同级 `lab3-blog/` 项目，包含 Server Actions、评论及 Prisma + SQLite 持久化。GitHub Pages 发布目录仅含静态导出。
+
+## 发布及验收
+
+`out/` 已推送至 `gh-pages` 分支根目录，GitHub Pages 发布地址：[我的博客](https://builtbychance.github.io/lab3-blog/)。本地预览与公网浏览器验证均通过十条 HTML 路由、七篇详情的直接访问、导航和静态资源检查。静态版 Link 关闭自动预取，以避免当前 Windows 静态导出版本的 RSC 预取资源路径差异。

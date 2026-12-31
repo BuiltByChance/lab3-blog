@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/lab3-blog/_next/static/chunks/34pmlg3odrf_g.js"
+3:I[70403,["$2"],""]
+4:I[12005,["$2"],"default"]
+5:I[45275,["$2"],"default"]
+e:I[96011,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[96011,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[96011,["$2"],"$14"]
+16:I[64632,["$2"],"IconMark"]
+:HL["/lab3-blog/_next/static/chunks/38gpbz7vjwtde.css","style"]
+7:X
+a:X
+a:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"space-y-4","children":[["$","$L3",null,{"prefetch":false,"href":"/posts","className":"text-sm text-blue-700 hover:underline","children":"← 返回文章列表"}],["$","section",null,{"className":"border-l-4 pl-4 space-y-4","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"Tailwind 上手记录"}],["$","p",null,{"className":"text-sm text-gray-500","children":["技术"," · ","2026-09-20"]}],["$","p",null,{"className":"whitespace-pre-wrap leading-relaxed","children":"原子类写多了，改样式反而更快。"}]]}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"tailwind-notes","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"posts","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/lab3-blog/_next/static/chunks/38gpbz7vjwtde.css","precedence":"next"}],["$","script","script-0",{"src":"/lab3-blog/_next/static/chunks/34pmlg3odrf_g.js","async":true}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"className":"min-h-screen flex flex-col","children":[["$","nav",null,{"className":"p-4 border-b","aria-label":"主导航","children":["$","div",null,{"className":"max-w-2xl mx-auto flex flex-wrap gap-5","children":[["$","$L3",null,{"prefetch":false,"href":"/","className":"hover:underline","children":"首页"}],["$","$L3",null,{"prefetch":false,"href":"/posts","className":"hover:underline","children":"文章列表"}],["$","$L3",null,{"prefetch":false,"href":"/about","className":"hover:underline","children":"关于"}]]}]}],["$","main",null,{"className":"max-w-2xl mx-auto w-full flex-1 p-4 sm:py-8","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"space-y-3","children":[["$","h1",null,{"className":"text-2xl font-bold","children":"页面不存在"}],["$","p",null,{"children":"页面不存在，回首页看看。"}],["$","$L3",null,{"prefetch":false,"href":"/","className":"text-blue-700 hover:underline","children":"返回首页"}]]}],[]]}]}],["$","footer",null,{"className":"text-center p-4 text-sm text-gray-500","children":"© 2026 我的博客"}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tailwind 上手记录 · 我的博客"}],["$","meta","1",{"name":"description","content":"原子类写多了，改样式反而更快。"}],["$","link","2",{"rel":"icon","href":"/lab3-blog/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L16","3",{}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$7"}},"a":"$@18","u":"$@19","b":"Hahy15LefHr8mMY09sOBL"}
+10:null
+7:300
+19:true
+7:C
+18:0
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"
